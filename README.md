@@ -18,7 +18,7 @@ resulting Vandermonde system is solved by Gaussian elimination.
 degree-n polynomial that minimizes the worst-case error over the interval. By the
 equioscillation theorem, the error of the minimax polynomial alternates in sign at
 exactly n + 2 points with equal magnitude. The implementation uses golden section
-search to locate error extrema and bisection to find the sign-change roots between
+search to locate error extrema and the bisection method to find the sign-change roots between
 them.
 
 ## Error Metrics
